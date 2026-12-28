@@ -23,6 +23,6 @@ The skyline shows the last 30 days, oldest on the left. Gold marks the busiest d
 
 GitHub Actions checks my contribution calendar hourly and redraws the skyline when the numbers change.
 
-[Drawing code](https://github.com/Katchowski/Katchowski/blob/main/skyline.py) · [Refresh history](https://github.com/Katchowski/Katchowski/actions/workflows/skyline.yml)
+[Drawing code](https://github.com/Katchowski/Katchowski/blob/main/skyline.py)
 
 </details>
