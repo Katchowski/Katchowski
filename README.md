@@ -3,8 +3,6 @@
   <img src="assets/lakefront.svg" width="100%" alt="katchowski — a train crosses the Chicago skyline at dusk">
 </picture></p>
 
-I study network engineering and run a homelab. Even my room lights are [Rosé Pine](https://rosepinetheme.com/).
-
 **[Pageshelf](https://github.com/Katchowski/pageshelf)** is a self-hosted library for all the HTML files I'd otherwise lose in `~/Downloads`.
 
 **[Rosie](https://github.com/Katchowski/rosie-releases)** is my Invidious client for Linux, with tabs and a mini player. [Download the AppImage](https://github.com/Katchowski/rosie-releases/releases/latest)
