@@ -12,7 +12,7 @@
 <!-- skyline -->
 <p><picture>
   <source media="(max-width: 650px), (min-width: 768px) and (max-width: 960px)" srcset="assets/skyline-small.svg">
-  <img src="assets/skyline.svg" width="100%" alt="Nov 29, 2026 to Dec 28, 2026: 277 contributions over 17 active days. Daily high: 61. Past year: 328.">
+  <img src="assets/skyline.svg" width="100%" alt="Nov 29, 2026 to Dec 28, 2026: 297 contributions over 17 active days. Daily high: 61. Past year: 348.">
 </picture></p>
 <!-- /skyline -->
 
